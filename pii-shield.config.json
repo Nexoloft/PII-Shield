@@ -1,0 +1,6 @@
+{
+  "entropy_threshold": 4.0,
+  "include_globs": ["*.log", "*.txt", "*.json", "*.ndjson"],
+  "exclude_globs": [".git/*", ".venv/*", "__pycache__/*"],
+  "max_file_size_bytes": 2000000
+}
